@@ -177,6 +177,12 @@ bindswitch --reload lid:on exec swaymsg output eDP-1 disable
 bindswitch --reload lid:off exec swaymsg output eDP-1 enable
 
 focus_follows_mouse no
+default_border none
+
+smart_gaps on
+gaps inner 10
+
+corner_radius 10
 #
 # Status Bar:
 #
