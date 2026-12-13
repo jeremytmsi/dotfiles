@@ -185,6 +185,8 @@ smart_gaps on
 gaps inner 10
 
 corner_radius 10
+
+blur enable
 #
 # Status Bar:
 #
